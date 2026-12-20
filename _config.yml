@@ -27,6 +27,16 @@ content:
     layout: list
     content:
       - layout: left
+        title: Bee Haven – Azure Data Pipeline
+        link: https://github.com/Mehrnoosh-Mohebi-Damabi/Bee-Haven
+        link_text: View on GitHub
+        quote: >
+          How does bee traffic at a hive in Schwartau change with the weather?
+        description: |
+          Built a dynamic Azure Data Factory pipeline to archive four hive sensor feeds in Azure Data Lake Storage. Used Python and pandas to pair over 1.25 million bee movement records by timestamp and prepare five Parquet tables. Checking 29 months of weather data against an hourly calendar revealed one missing hour out of 21,144.
+
+          ![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Parquet](https://img.shields.io/badge/Parquet-00695C?style=flat-square)
+      - layout: left
         title: Liane's Library
         link: https://github.com/Mehrnoosh-Mohebi-Damabi/Lian-s-Library
         link_text: View on GitHub
@@ -133,6 +143,7 @@ content:
   - title: Certificates
     layout: text
     content: |
+      - [Microsoft Certified: Azure Data Fundamentals (DP-900)](https://learn.microsoft.com/api/credentials/share/en-us/mehrnooshMohebiDamabi-7973/573A0A64C3493C02?sharingId=6AEEAC24D68A0648) · Microsoft · December 2026
       - [PCEP – Certified Entry-Level Python Programmer](https://github.com/Mehrnoosh-Mohebi-Damabi/My-Certificates/blob/main/certificate_on64.jJfN.M25V.pdf) · Python Institute
       - [Practical A/B Testing](https://github.com/Mehrnoosh-Mohebi-Damabi/My-Certificates/blob/main/CertificateOfCompletion_Practical%20AB%20Testing.pdf) · LinkedIn Learning
       - [Statistics Foundations 1: The Basics](https://github.com/Mehrnoosh-Mohebi-Damabi/My-Certificates/blob/main/CertificateOfCompletion_Statistics%20Foundations%201%20The%20Basics%20.pdf)
