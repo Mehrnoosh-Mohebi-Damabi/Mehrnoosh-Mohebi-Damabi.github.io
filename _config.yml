@@ -5,6 +5,7 @@ title: Data Science & AI | Python & SQL
 darkmode: never
 github_username: Mehrnoosh-Mohebi-Damabi
 linkedin_username: mehrnoosh-mohebi
+email: mehrnoosh.mohebi@gmail.com
 about_title: About Me
 about_content: |
   I have a master's degree in Computer Software Engineering and over 14 years of experience in IT infrastructure, information security and digital product development. I am now building a hands-on technical career in **Data Science & AI** through my Weiterbildung at **WBS CODING SCHOOL**.
@@ -18,12 +19,14 @@ content:
     content: |
       **Programming & Data:** Python (PCEP certified), SQL, pandas, NumPy, BigQuery
 
+      **Cloud & Data Engineering:** Microsoft Azure (DP-900 certified), Azure Data Factory, Azure Data Lake Storage, Parquet
+
       **Visualisation & Applications:** Tableau, Looker Studio, Streamlit, MySQL, SQLAlchemy
 
       **Methods:** Data cleaning, exploratory analysis, statistical testing, A/B testing, dashboard development
 
       **Professional foundation:** IT infrastructure, information security, risk assessment, requirements analysis and cross-functional collaboration
-  - title: Selected Learning Projects
+  - title: Selected Projects
     layout: list
     content:
       - layout: left
@@ -89,31 +92,31 @@ content:
   - title: Professional Experience
     layout: list
     content:
-      - layout: right
+      - layout: left
         title: 40cplus
         sub_title: Product Manager · Freelance
         caption: September 2025 – July 2026
         description: |
           Defined roadmaps, technical requirements and development priorities. Connected user research with implementation and aligned product, engineering and marketing objectives.
-      - layout: right
+      - layout: left
         title: KONZENS
         sub_title: Administrative Assistant · Part-time
         caption: June 2024 – June 2025
         description: |
           Supported documentation and scheduling in a German workplace in Düsseldorf.
-      - layout: right
+      - layout: left
         title: Simurghnameh
         sub_title: Product & Project Manager
         caption: February 2022 – June 2025
         description: |
           Helped take a web platform from concept to launch. Synthesised findings from approximately 20 user interviews with an assistant and translated them into development tasks. Monitored usage as the platform grew from zero to approximately 50 unique daily visitors over a year.
-      - layout: right
+      - layout: left
         title: Saman Electronic Payment
         sub_title: Product & Project Manager / Agile Coach
         caption: June 2021 – May 2022
         description: |
           Supported agile delivery, cross-functional coordination and Jira reporting in a banking technology environment.
-      - layout: right
+      - layout: left
         title: PooyeGaam Co.
         sub_title: Senior IT Project Manager
         caption: December 2010 – April 2021
